@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineQuick — Avaliação</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" >CineQuick</a>
+
+      <div class="mobile-menu" id="mobileToggle">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+      </div>
+
+      <ul class="nav-list" id="navList">
+        <li><a href="/Site avaliador.html">Home</a></li>
+        <li><a href="/Ajuda.html">Ajuda</a></li>
+        <li><a href="/filmes.html">Filmes</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Wrapper que coloca carrossel + descrição lado a lado -->
+    <div class="content">
+      <!-- CARROSSEL -->
+      <div class="carousel" aria-label="Carrossel de imagens">
+        <!-- inputs controlam slides -->
+        <input type="radio" name="slide" id="slide1" checked>
+        <input type="radio" name="slide" id="slide2">
+        <input type="radio" name="slide" id="slide3">
+
+        <div class="slides">
+          <div class="slide"><img src="aranha 1.jpg" alt="Imagem 1"></div>
+          <div class="slide"><img src="aranha 2.jpg" alt="Imagem 2"></div>
+          <div class="slide"><img src="aranha 3.jpg" alt="Imagem 3"></div>
+        </div>
+
+        <div class="navigation" aria-hidden="true">
+          <label for="slide1" class="nav-btn"></label>
+          <label for="slide2" class="nav-btn"></label>
+          <label for="slide3" class="nav-btn"></label>
+        </div>
+
+        <div class="arrows" aria-hidden="true">
+          <label for="slide1" class="arrow prev prev-2">&#10094;</label>
+          <label for="slide2" class="arrow prev prev-3">&#10094;</label>
+          <label for="slide2" class="arrow next next-1">&#10095;</label>
+          <label for="slide3" class="arrow next next-2">&#10095;</label>
+        </div>
+      </div>
+
+      <!-- DESCRIÇÃO AO LADO -->
+      <aside class="description" role="article">
+        <h2>Sinopse</h2>
+        <p>
+          Em "Homem-Aranha: Através do Aranhaverso", o jovem Miles Morales retorna como o Homem-Aranha,
+          embarcando em uma aventura épica através do multiverso. Junto com Gwen Stacy e um grupo de
+          Homens-Aranha de diferentes dimensões, eles enfrentam novos desafios e inimigos enquanto exploram
+          realidades alternativas. O filme é uma sequência do aclamado "Homem-Aranha no Aranhaverso" e
+          promete trazer mais ação, emoção e visuais deslumbrantes.
+        </p>
+
+        <!-- Container para a imagem + link -->
+        <div class="prime-access">
+          <a href="https://www.primevideo.com/dp/amzn1.dv.gti.3bb7a191-51ba-457b-8272-d5dd4dd681fc?autoplay=0&ref_=atv_cf_strg_wb" target="_blank">
+        <img src="prime video.jpg" alt="Prime Video" class="prime-logo">
+         </a>
+          <a href="https://www.primevideo.com/dp/amzn1.dv.gti.3bb7a191-51ba-457b-8272-d5dd4dd681fc?autoplay=0&ref_=atv_cf_strg_wb" target="_blank" class="prime-link">
+        Assistir agora
+      </a>
+</div>
+
+      </aside>
+    </div>
+
+   <div class="rating">
+  <h3>Avalie este filme:</h3>
+  <div class="stars">
+    <input type="radio" id="star5" name="rating" value="5">
+    <label for="star5">★</label>
+
+    <input type="radio" id="star4" name="rating" value="4">
+    <label for="star4">★</label>
+
+    <input type="radio" id="star3" name="rating" value="3">
+    <label for="star3">★</label>
+
+    <input type="radio" id="star2" name="rating" value="2">
+    <label for="star2">★</label>
+
+    <input type="radio" id="star1" name="rating" value="1">
+    <label for="star1">★</label>
+  </div>
+</div>
+
+<div class="comments">
+  <h3>Deixe seu comentário:</h3>
+  <form>
+    <textarea placeholder="Escreva aqui sua opinião..." required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <div class="comment-list">
+    <div class="comment">
+      <p><strong>Maria:</strong> Adorei o filme, animação incrível! 😍</p>
+    </div>
+    <div class="comment">
+      <p><strong>João:</strong> Achei o roteiro meio confuso, mas a trilha sonora é top.</p>
+    </div>
+  </div>
+</div>
+
+
+
+ <footer>
+    <p>© 2025 CineQuick. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

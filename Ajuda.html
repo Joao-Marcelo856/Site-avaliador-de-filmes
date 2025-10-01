@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suporte - CineQuick</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* ==== Estilos específicos do suporte ==== */
+body.suporte {
+  font-family: Arial, sans-serif;
+  background-color: #1c1c28;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+header.suporte-header {
+  background: #23232e;
+  padding: 15px;
+  text-align: center;
+}
+
+header.suporte-header h1 {
+  color: gold;
+  font-size: 28px;
+  margin: 0;
+}
+
+main.suporte-main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.suporte-section {
+  margin-bottom: 40px;
+  background: rgba(35, 35, 46, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.suporte-section h2 {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+.faq p {
+  margin: 8px 0;
+}
+
+.suporte-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.suporte-section input,
+.suporte-section textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.suporte-section textarea {
+  resize: none;
+  min-height: 100px;
+}
+
+.suporte-section button {
+  align-self: flex-start;
+  background: gold;
+  color: #23232e;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.suporte-section button:hover {
+  background: orange;
+}
+
+.links a {
+  color: gold;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.links a:hover {
+  color: orange;
+}
+
+footer.suporte-footer {
+  background: #23232e;
+  text-align: center;
+  color: #aaa;
+  padding: 10px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body class="suporte">
+<header class="suporte-header">
+  <h1>Central de Suporte - CineQuick</h1>
+</header>
+
+<main class="suporte-main">
+  <!-- FAQ -->
+  <section class="suporte-section faq">
+    <h2>Perguntas Frequentes</h2>
+    <p><strong>📌 Como faço para avaliar um filme?</strong><br>
+    Vá até a página do filme, role até a seção de estrelas e clique na nota desejada.</p>
+
+    <p><strong>📌 Posso deixar mais de um comentário?</strong><br>
+    Sim, você pode enviar quantos comentários quiser, mas evite spam 😉.</p>
+
+    <p><strong>📌 O site é gratuito?</strong><br>
+    Sim! Todo o conteúdo do CineQuick é gratuito para uso pessoal.</p>
+  </section>
+
+  <!-- Formulário de contato -->
+  <section class="suporte-section contato">
+    <h2>Fale Conosco</h2>
+    <form action="https://formspree.io/f/xanpjnqz" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu email" required>
+      <textarea name="mensagem" placeholder="Escreva sua dúvida..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Links úteis -->
+  <section class="suporte-section links">
+    <h2>Links Rápidos</h2>
+    <p><a href="/Site avaliador.html">🏠 Voltar para Home</a></p>
+    <p><a href="/filmes.html">🎬 Catálogo de Filmes</a></p>
+    <p><a href="/Ajuda.html">📞 Suporte</a></p>
+  </section>
+</main>
+
+<footer class="suporte-footer">
+  <p>© 2025 CineQuick - Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,102 @@
+/* ==== SUPORTE PAGE ==== */
+
+body.suporte {
+  font-family: Arial, sans-serif;
+  background-color: #1c1c28;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+header.suporte-header {
+  background: #23232e;
+  padding: 15px;
+  text-align: center;
+}
+
+header.suporte-header h1 {
+  color: gold;
+  font-size: 28px;
+  margin: 0;
+}
+
+main.suporte-main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.suporte-section {
+  margin-bottom: 40px;
+  background: rgba(35, 35, 46, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.suporte-section h2 {
+  color: gold;
+  margin-bottom: 15px;
+}
+
+/* FAQ */
+.faq p {
+  margin: 8px 0;
+}
+
+/* Formulário de contato */
+.suporte-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.suporte-section input,
+.suporte-section textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.suporte-section textarea {
+  resize: none;
+  min-height: 100px;
+}
+
+.suporte-section button {
+  align-self: flex-start;
+  background: gold;
+  color: #23232e;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.suporte-section button:hover {
+  background: orange;
+}
+
+/* Lista de links */
+.links a {
+  color: gold;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.links a:hover {
+  color: orange;
+}
+
+/* Footer */
+footer.suporte-footer {
+  background: #23232e;
+  text-align: center;
+  color: #aaa;
+  padding: 10px;
+  margin-top: 40px;
+}
